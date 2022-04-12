@@ -1,1 +1,1 @@
-bruh
+Here you will find the mechanical assembly intructions for this project. You'll also have all the informations about the hardware that we used to assemble the robot. The assembly will be split in four sections: the head, the legs, the body and the final assembly.
